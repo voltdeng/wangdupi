@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#f8f4ff">
+  <meta name="theme-color" content="#fff8f0">
   <meta name="description" content="王肚皮，生日快乐！Happy Birthday!">
   <meta name="robots" content="noindex, nofollow">
   <title>王肚皮 · Happy Birthday</title>
@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <div class="photo-bg" aria-hidden="true"></div>
   <div class="confetti" id="confetti" aria-hidden="true"></div>
 
   <div class="balloons balloons--left" aria-hidden="true">
@@ -21,32 +22,32 @@
           <stop offset="1" stop-color="#7b5be8"/>
         </linearGradient>
         <linearGradient id="lb-blue" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stop-color="#d9e8ff"/>
-          <stop offset="1" stop-color="#5f82f0"/>
+          <stop offset="0" stop-color="#ffe2cf"/>
+          <stop offset="1" stop-color="#e4a07e"/>
         </linearGradient>
         <linearGradient id="lb-light" x1="0" y1="0" x2="1" y2="1">
           <stop offset="0" stop-color="#ffffff"/>
-          <stop offset="1" stop-color="#c2b3ff"/>
+          <stop offset="1" stop-color="#f0d2c1"/>
         </linearGradient>
       </defs>
 
       <g class="balloon balloon--a">
-        <path d="M104 188 C 126 238 76 268 102 360" stroke="#b6a7e6" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M104 188 C 126 238 76 268 102 360" stroke="#d2b3ac" stroke-width="1.6" stroke-linecap="round"/>
         <path d="M93 175 l11 14 11 -14 z" fill="#7b5be8"/>
         <ellipse cx="104" cy="112" rx="56" ry="68" fill="url(#lb-purple)"/>
         <ellipse cx="84" cy="86" rx="13" ry="22" transform="rotate(-28 84 86)" fill="#ffffff" fill-opacity=".25"/>
       </g>
 
       <g class="balloon balloon--b">
-        <path d="M188 144 C 170 200 212 250 184 330" stroke="#b6a7e6" stroke-width="1.6" stroke-linecap="round"/>
-        <path d="M177 132 l11 14 11 -14 z" fill="#5f82f0"/>
+        <path d="M188 144 C 170 200 212 250 184 330" stroke="#d2b3ac" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M177 132 l11 14 11 -14 z" fill="#e4a07e"/>
         <ellipse cx="188" cy="77" rx="43" ry="53" fill="url(#lb-blue)"/>
         <ellipse cx="174" cy="58" rx="10" ry="17" transform="rotate(-28 174 58)" fill="#ffffff" fill-opacity=".28"/>
       </g>
 
       <g class="balloon balloon--c">
-        <path d="M57 310 C 49 340 62 362 53 388" stroke="#b6a7e6" stroke-width="1.5" stroke-linecap="round"/>
-        <path d="M48 299 l9 12 9 -12 z" fill="#b9a8ff"/>
+        <path d="M57 310 C 49 340 62 362 53 388" stroke="#d2b3ac" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M48 299 l9 12 9 -12 z" fill="#dcb3a0"/>
         <ellipse cx="57" cy="259" rx="30" ry="37" fill="url(#lb-light)"/>
         <ellipse cx="48" cy="246" rx="7" ry="13" transform="rotate(-28 48 246)" fill="#ffffff" fill-opacity=".5"/>
       </g>
@@ -61,21 +62,21 @@
           <stop offset="1" stop-color="#6e51df"/>
         </linearGradient>
         <linearGradient id="rb-blue" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stop-color="#d3e4ff"/>
-          <stop offset="1" stop-color="#5a7fee"/>
+          <stop offset="0" stop-color="#ffe5d4"/>
+          <stop offset="1" stop-color="#e39c7b"/>
         </linearGradient>
       </defs>
 
       <g class="balloon balloon--d">
-        <path d="M178 148 C 200 200 160 246 188 338" stroke="#b6a7e6" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M178 148 C 200 200 160 246 188 338" stroke="#d2b3ac" stroke-width="1.6" stroke-linecap="round"/>
         <path d="M168 135 l10 14 10 -14 z" fill="#6e51df"/>
         <ellipse cx="178" cy="80" rx="48" ry="58" fill="url(#rb-purple)"/>
         <ellipse cx="160" cy="59" rx="11" ry="19" transform="rotate(-28 160 59)" fill="#ffffff" fill-opacity=".24"/>
       </g>
 
       <g class="balloon balloon--e">
-        <path d="M88 208 C 70 258 110 300 86 378" stroke="#b6a7e6" stroke-width="1.5" stroke-linecap="round"/>
-        <path d="M79 197 l9 12 9 -12 z" fill="#5a7fee"/>
+        <path d="M88 208 C 70 258 110 300 86 378" stroke="#d2b3ac" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M79 197 l9 12 9 -12 z" fill="#e39c7b"/>
         <ellipse cx="88" cy="154" rx="34" ry="42" fill="url(#rb-blue)"/>
         <ellipse cx="77" cy="140" rx="8" ry="14" transform="rotate(-28 77 140)" fill="#ffffff" fill-opacity=".28"/>
       </g>
@@ -102,6 +103,27 @@
       </div>
       <p class="pun">肚子的肚，肚皮的皮</p>
       <p class="wish">生日快乐！愿你每天都被好心情包围。</p>
+
+      <section class="memories" aria-label="这一天的合照和小可爱">
+        <figure class="friends-photo">
+          <div class="friends-photo__frame">
+            <span class="friends-photo__tape" aria-hidden="true"></span>
+            <img
+              src="assets/photo-friends.jpg"
+              alt="和朋友们在一起的冬日合照"
+              decoding="async"
+            >
+          </div>
+          <figcaption class="friends-photo__caption">和可爱的你们，一起过冬天</figcaption>
+        </figure>
+        <figure class="cute-photo">
+          <img
+            src="assets/photo-cute.jpg"
+            alt="几只咧嘴笑的毛绒挂件"
+            decoding="async"
+          >
+        </figure>
+      </section>
 
       <div class="bgm" role="group" aria-label="背景音乐">
         <span class="bgm__note" aria-hidden="true">♪</span>

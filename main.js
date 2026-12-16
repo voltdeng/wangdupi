@@ -120,7 +120,7 @@
     const wrap = document.getElementById("confetti");
     if (!wrap || reduceMotion) return;
 
-    const colors = ["#7b5ce8", "#a58bf5", "#5f84f2", "#c8b9ff", "#8ba8ff", "#bca6ff"];
+    const colors = ["#c98466", "#e7b08f", "#a98be0", "#f1d2b8", "#d9b8d0", "#b99ae8", "#f4c8a9"];
     const count = window.innerWidth < 700 ? 22 : 36;
     const fragment = document.createDocumentFragment();
 

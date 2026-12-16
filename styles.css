@@ -1,18 +1,20 @@
 /* ============================================================
    王肚皮 · Happy Birthday
-   紫色 / 白色 / 蓝色
+   暖白 / 奶油 / 紫
    ============================================================ */
 
 :root {
-  --white: #ffffff;
-  --bg: #fbf8ff;
-  --purple: #7b5ce8;
-  --purple-deep: #5638bd;
-  --purple-soft: #ede6ff;
-  --blue: #5f84f2;
-  --blue-soft: #e3edff;
-  --ink: #342655;
-  --muted: #81729e;
+  --white: #fffdf9;
+  --bg: #fffaf4;
+  --cream: #fff7ef;
+  --peach: #e7a685;
+  --peach-deep: #c88566;
+  --peach-soft: #f9e6d8;
+  --purple: #7c5bd6;
+  --purple-deep: #5a3b9a;
+  --purple-soft: #f0e7fb;
+  --ink: #3b2a40;
+  --muted: #8a7884;
   --font-sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", "Segoe UI", system-ui, sans-serif;
   --font-display: "Arial Black", "Segoe UI Black", "Helvetica Neue", Arial, sans-serif;
   --font-serif: Georgia, "Times New Roman", serif;
@@ -44,22 +46,21 @@ body {
   font-size: 16px;
   line-height: 1.7;
   background:
-    radial-gradient(62vw 54vw at 6% 6%, rgba(196, 177, 255, 0.66), transparent 64%),
-    radial-gradient(52vw 48vw at 97% 16%, rgba(173, 203, 255, 0.58), transparent 65%),
-    radial-gradient(62vw 54vw at 50% 112%, rgba(207, 191, 255, 0.62), transparent 66%),
-    linear-gradient(158deg, #fcfaff 0%, #f5efff 46%, #eef5ff 100%);
-  background-attachment: fixed;
+    radial-gradient(64vw 56vw at 5% 8%, rgba(247, 205, 175, 0.62), transparent 64%),
+    radial-gradient(50vw 48vw at 98% 14%, rgba(226, 202, 240, 0.55), transparent 66%),
+    radial-gradient(68vw 58vw at 52% 112%, rgba(247, 215, 191, 0.62), transparent 68%),
+    linear-gradient(160deg, #fffdfb 0%, #fff8f0 46%, #fbf3fa 100%);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
 
 ::selection {
-  color: #2c1f55;
-  background: #d8c9ff;
+  color: #3b2a40;
+  background: #f4d8c4;
 }
 
 :focus-visible {
-  outline: 3px solid rgba(95, 132, 242, 0.85);
+  outline: 3px solid rgba(124, 91, 214, 0.8);
   outline-offset: 4px;
 }
 
@@ -74,6 +75,23 @@ button {
 
 audio {
   display: none;
+}
+
+/* ---------- 照片虚化背景 ---------- */
+
+.photo-bg {
+  position: absolute;
+  top: -4%;
+  right: 0;
+  left: 0;
+  z-index: 0;
+  height: 112vh;
+  pointer-events: none;
+  background: url("assets/photo-friends.jpg") center 34% / cover no-repeat;
+  filter: blur(28px) saturate(0.82);
+  opacity: 0.16;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.5) 55%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.5) 55%, transparent 100%);
 }
 
 /* ---------- 背景装饰 ---------- */
@@ -190,7 +208,7 @@ audio {
 }
 
 .eyebrow span {
-  color: var(--blue);
+  color: var(--peach-deep);
   font-size: 12px;
   letter-spacing: 0;
   text-indent: 0;
@@ -229,7 +247,7 @@ audio {
 @supports ((-webkit-background-clip: text) or (background-clip: text)) {
   .title__birthday {
     color: transparent;
-    background: linear-gradient(135deg, #6444d6 0%, #7a5be8 36%, #5c82f0 100%);
+    background: linear-gradient(135deg, #5f3fc4 0%, #7c5bd6 42%, #b67a9f 76%, #d49678 100%);
     background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -245,7 +263,7 @@ audio {
 }
 
 .name-row__star {
-  color: var(--blue);
+  color: var(--peach-deep);
   font-size: 12px;
   line-height: 1;
   opacity: 0.78;
@@ -283,6 +301,87 @@ audio {
   line-height: 1.8;
 }
 
+/* ---------- 合照与小可爱 ---------- */
+
+.memories {
+  position: relative;
+  width: min(100%, 560px);
+  margin: clamp(20px, 3.4vh, 30px) auto 0;
+}
+
+.friends-photo {
+  margin: 0;
+}
+
+.friends-photo__frame {
+  position: relative;
+  padding: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-radius: 26px;
+  background: #fffdf9;
+  box-shadow: 0 28px 60px -34px rgba(110, 74, 78, 0.5);
+  transform: rotate(-0.6deg);
+}
+
+.friends-photo__tape {
+  position: absolute;
+  top: -12px;
+  left: 11%;
+  z-index: 2;
+  width: clamp(66px, 16vw, 96px);
+  height: 24px;
+  border-right: 1px dashed rgba(255, 255, 255, 0.85);
+  border-left: 1px dashed rgba(255, 255, 255, 0.85);
+  background: rgba(240, 207, 173, 0.8);
+  box-shadow: 0 2px 4px rgba(104, 73, 66, 0.08);
+  opacity: 0.92;
+  transform: rotate(-3.5deg);
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
+}
+
+.friends-photo__frame img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center 42%;
+  border-radius: 18px;
+}
+
+.friends-photo__caption {
+  margin-top: 12px;
+  color: var(--muted);
+  font-family: var(--font-hand);
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.cute-photo {
+  position: absolute;
+  right: -4px;
+  bottom: 42px;
+  z-index: 3;
+  width: clamp(92px, 18vw, 120px);
+  margin: 0;
+  padding: 5px;
+  border-radius: 50%;
+  background: #fffdf9;
+  box-shadow: 0 16px 34px -18px rgba(104, 71, 77, 0.55);
+  transform: rotate(6deg);
+}
+
+.cute-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: 50% 32%;
+  border-radius: 50%;
+}
+
 /* ---------- 背景音乐 ---------- */
 
 .bgm {
@@ -292,11 +391,11 @@ audio {
   width: min(100%, 480px);
   margin: clamp(18px, 3.2vh, 26px) auto 0;
   padding: 11px 12px 11px 16px;
-  border: 1px solid rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.9);
   border-radius: 18px;
   text-align: left;
-  background: rgba(255, 255, 255, 0.68);
-  box-shadow: 0 18px 40px -32px rgba(75, 48, 157, 0.55);
+  background: rgba(255, 253, 248, 0.82);
+  box-shadow: 0 18px 40px -30px rgba(120, 80, 72, 0.38);
   -webkit-backdrop-filter: blur(18px);
   backdrop-filter: blur(18px);
 }
@@ -311,8 +410,8 @@ audio {
   color: var(--purple-deep);
   font-size: 18px;
   line-height: 1;
-  background: linear-gradient(135deg, var(--purple-soft), #f8f4ff);
-  box-shadow: inset 0 0 0 1px rgba(123, 92, 232, 0.1);
+  background: linear-gradient(135deg, var(--peach-soft), #fffaf5);
+  box-shadow: inset 0 0 0 1px rgba(200, 133, 102, 0.14);
 }
 
 .bgm__body {
@@ -351,8 +450,8 @@ audio {
   border: 0;
   border-radius: 50%;
   color: var(--purple-deep);
-  background: linear-gradient(135deg, var(--purple-soft), #f8f4ff);
-  box-shadow: inset 0 0 0 1px rgba(123, 92, 232, 0.1);
+  background: linear-gradient(135deg, var(--peach-soft), #fffaf5);
+  box-shadow: inset 0 0 0 1px rgba(200, 133, 102, 0.14);
   transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
 }
 
@@ -368,8 +467,8 @@ audio {
 
 .bgm__toggle.is-playing {
   color: #fff;
-  background: linear-gradient(135deg, #6848dc 0%, #5b82ee 100%);
-  box-shadow: none;
+  background: linear-gradient(135deg, #5b3aab 0%, #7756d0 55%, #b17a9d 100%);
+  box-shadow: 0 10px 22px -12px rgba(84, 53, 130, 0.55);
 }
 
 .bgm__toggle.is-playing .icon-play {
@@ -407,8 +506,8 @@ audio {
   border: 1px solid rgba(255, 255, 255, 0.86);
   border-radius: 22px;
   color: var(--ink);
-  background: rgba(255, 255, 255, 0.8);
-  box-shadow: 0 22px 48px -30px rgba(75, 48, 157, 0.55);
+  background: rgba(255, 253, 248, 0.86);
+  box-shadow: 0 22px 48px -30px rgba(120, 80, 72, 0.38);
   text-align: left;
   transition: transform 0.28s ease, box-shadow 0.28s ease, background-color 0.35s ease, border-color 0.35s ease;
   -webkit-backdrop-filter: blur(18px);
@@ -424,8 +523,8 @@ audio {
   height: 54px;
   border-radius: 50%;
   color: var(--purple-deep);
-  background: linear-gradient(135deg, var(--purple-soft), #f8f4ff);
-  box-shadow: inset 0 0 0 1px rgba(123, 92, 232, 0.1);
+  background: linear-gradient(135deg, var(--peach-soft), #fffaf5);
+  box-shadow: inset 0 0 0 1px rgba(200, 133, 102, 0.14);
   transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
 }
 
@@ -536,7 +635,7 @@ audio {
   bottom: 0;
   left: 0;
   height: 3px;
-  background: rgba(123, 92, 232, 0.09);
+  background: rgba(200, 133, 102, 0.13);
   pointer-events: none;
   transition: background 0.3s ease;
 }
@@ -546,15 +645,15 @@ audio {
   width: 0;
   height: 100%;
   border-radius: 0 99px 99px 0;
-  background: linear-gradient(90deg, var(--purple), var(--blue));
+  background: linear-gradient(90deg, var(--purple), var(--peach-deep));
   transition: width 0.2s linear;
 }
 
 .track.is-playing {
   border-color: rgba(255, 255, 255, 0.1);
   color: #fff;
-  background: linear-gradient(135deg, #6848dc 0%, #6f62e8 46%, #5b82ee 100%);
-  box-shadow: 0 28px 58px -26px rgba(77, 53, 178, 0.8);
+  background: linear-gradient(135deg, #5e3dae 0%, #7a57cf 50%, #b27a98 100%);
+  box-shadow: 0 28px 58px -26px rgba(95, 60, 120, 0.55);
 }
 
 .track.is-playing .track__play {
@@ -614,7 +713,7 @@ audio {
 @media (hover: hover) {
   .track:hover {
     transform: translateY(-4px);
-    box-shadow: 0 28px 56px -28px rgba(75, 48, 157, 0.62);
+    box-shadow: 0 28px 56px -28px rgba(120, 80, 72, 0.46);
   }
 
   .bgm__toggle:hover {
@@ -643,7 +742,7 @@ audio {
 
 .footer {
   margin-top: clamp(20px, 4vh, 34px);
-  color: rgba(84, 66, 119, 0.55);
+  color: rgba(93, 69, 82, 0.55);
   font-size: 10px;
   letter-spacing: 0.24em;
   line-height: 1.6;
