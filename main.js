@@ -11,7 +11,9 @@
     typeof window.matchMedia === "function" &&
     window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  const buttons = Array.from(document.querySelectorAll(".track[data-audio]"));
+  const buttons = Array.from(
+    document.querySelectorAll(".track[data-audio], .bgm__toggle[data-audio]")
+  );
   const messageEl = document.getElementById("audioMessage");
   const tracks = new Map();
 

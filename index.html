@@ -103,33 +103,31 @@
       <p class="pun">肚子的肚，肚皮的皮</p>
       <p class="wish">生日快乐！愿你每天都被好心情包围。</p>
 
+      <div class="bgm" role="group" aria-label="背景音乐">
+        <span class="bgm__note" aria-hidden="true">♪</span>
+        <span class="bgm__body">
+          <span class="bgm__eyebrow">背景音乐</span>
+          <span class="bgm__title">Happy Birthday to You</span>
+        </span>
+        <button
+          class="bgm__toggle"
+          type="button"
+          data-audio="audio-bgm"
+          data-label="Happy Birthday to You"
+          aria-label="播放 · Happy Birthday to You"
+        >
+          <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5.5v13l10-6.5z" fill="currentColor"/></svg>
+          <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.2v14H7zM13.8 5H17v14h-3.2z" fill="currentColor"/></svg>
+        </button>
+      </div>
+
       <div class="tracks" role="group" aria-label="生日歌曲">
         <button
           class="track"
           type="button"
-          data-audio="audio-hb"
-          data-label="生日快乐歌（儿歌版）"
-          aria-label="播放 · 生日快乐歌（儿歌版）"
-        >
-          <span class="track__play" aria-hidden="true">
-            <svg class="icon-play" viewBox="0 0 24 24"><path d="M8.5 5.5v13l10-6.5z" fill="currentColor"/></svg>
-            <svg class="icon-pause" viewBox="0 0 24 24"><path d="M7 5h3.2v14H7zM13.8 5H17v14h-3.2z" fill="currentColor"/></svg>
-          </span>
-          <span class="track__body">
-            <span class="track__eyebrow">儿歌版</span>
-            <span class="track__title">生日快乐歌</span>
-            <span class="track__meta">Happy Birthday Song · CoComelon</span>
-          </span>
-          <span class="track__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-          <span class="track__progress" aria-hidden="true"><i></i></span>
-        </button>
-
-        <button
-          class="track"
-          type="button"
-          data-audio="audio-cure"
-          data-label="The Cure（Lady Gaga）"
-          aria-label="播放 · The Cure（Lady Gaga）"
+          data-audio="audio-song"
+          data-label="生如夏花（朴树）"
+          aria-label="播放 · 生如夏花（朴树）"
         >
           <span class="track__play" aria-hidden="true">
             <svg class="icon-play" viewBox="0 0 24 24"><path d="M8.5 5.5v13l10-6.5z" fill="currentColor"/></svg>
@@ -137,8 +135,8 @@
           </span>
           <span class="track__body">
             <span class="track__eyebrow">单曲</span>
-            <span class="track__title">The Cure</span>
-            <span class="track__meta">Lady Gaga</span>
+            <span class="track__title">生如夏花</span>
+            <span class="track__meta">朴树</span>
           </span>
           <span class="track__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
           <span class="track__progress" aria-hidden="true"><i></i></span>
@@ -153,14 +151,15 @@
   </main>
 
   <audio
-    id="audio-hb"
+    id="audio-bgm"
     preload="metadata"
-    src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/9e/98/e39e9883-427f-ddbe-875c-e9c60e5d3818/mzaf_16353553034041479558.plus.aac.p.m4a"
+    loop
+    src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/8a/5d/d48a5d87-99d8-794a-9fe0-93d51bb1e358/mzaf_8699179784266891060.plus.aac.p.m4a"
   ></audio>
   <audio
-    id="audio-cure"
+    id="audio-song"
     preload="metadata"
-    src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/7c/56/9c7c5636-d019-74b5-56ba-84f40b01dfab/mzaf_11397362628090492062.plus.aac.p.m4a"
+    src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/75/e6/f3/75e6f392-7b96-109a-dde2-90caab1c0649/mzaf_18369198455707672235.plus.aac.p.m4a"
   ></audio>
 
   <script src="main.js"></script>
