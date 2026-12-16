@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 190" role="img" aria-label="玻璃罩里的玫瑰">
+  <g stroke="#6a4aad" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M113 27 l2 4.8 4.8 2 -4.8 2 -2 4.8 -2 -4.8 -4.8 -2 4.8 -2z" fill="#e9b45f" stroke="none"/>
+    <circle cx="27" cy="50" r="1.8" fill="#b99be8" stroke="none"/>
+    <circle cx="132" cy="104" r="1.5" fill="#e7a685" stroke="none"/>
+
+    <path d="M39 154 C34 113 42 48 75 30 C108 48 116 113 111 154" fill="#fffdf9" fill-opacity=".28" stroke="#9a84d2"/>
+    <path d="M50 62 C46 92 46 124 49 146" fill="none" stroke="#ffffff" stroke-width="2.5" opacity=".75"/>
+    <circle cx="75" cy="26" r="4" fill="#e7a685"/>
+
+    <path d="M75 148 C73 133 75 119 75 106" fill="none" stroke="#829476" stroke-width="4"/>
+    <path d="M74 133 C63 125 52 127 47 136 C57 141 67 139 74 134 Z" fill="#a7b58f" stroke-width="2.6"/>
+    <path d="M76 141 C88 132 100 134 106 143 C95 148 84 146 76 142 Z" fill="#b6c29e" stroke-width="2.6"/>
+
+    <ellipse cx="75" cy="69" rx="17" ry="14" fill="#e7a0a8" stroke-width="2.6"/>
+    <ellipse cx="58" cy="81" rx="16" ry="12" transform="rotate(-32 58 81)" fill="#efb3b3" stroke-width="2.6"/>
+    <ellipse cx="92" cy="81" rx="16" ry="12" transform="rotate(32 92 81)" fill="#efb3b3" stroke-width="2.6"/>
+    <ellipse cx="64" cy="96" rx="15" ry="11" transform="rotate(30 64 96)" fill="#e7a0a8" stroke-width="2.6"/>
+    <ellipse cx="86" cy="96" rx="15" ry="11" transform="rotate(-30 86 96)" fill="#e7a0a8" stroke-width="2.6"/>
+    <ellipse cx="75" cy="85" rx="13" ry="12" fill="#f6c1bb" stroke-width="2.6"/>
+    <path d="M75 78 C68 82 68 91 75 95 C82 91 82 82 75 78 Z" fill="#fbe0d6" stroke-width="2.2"/>
+    <path d="M75 84 C71 86 71 90 75 92 C79 90 79 86 75 84 Z" fill="none" stroke-width="2"/>
+
+    <ellipse cx="75" cy="164" rx="48" ry="11" fill="#f4d8c4"/>
+    <path d="M38 154 C46 160 104 160 112 154" fill="none" stroke-width="2"/>
+    <path d="M49 163 C60 170 90 170 101 163" fill="none" stroke-width="2" opacity=".55"/>
+  </g>
+</svg>

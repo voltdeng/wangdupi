@@ -293,14 +293,6 @@ audio {
   line-height: 1.6;
 }
 
-.wish {
-  max-width: 28em;
-  margin: 12px auto 0;
-  color: var(--muted);
-  font-size: clamp(13px, 3vw, 15px);
-  line-height: 1.8;
-}
-
 /* ---------- 合照与小可爱 ---------- */
 
 .memories {
@@ -380,6 +372,39 @@ audio {
   object-fit: cover;
   object-position: 50% 32%;
   border-radius: 50%;
+}
+
+/* ---------- 小王子装饰 ---------- */
+
+.little-prince {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: clamp(8px, 2.6vw, 20px);
+  width: min(100%, 380px);
+  margin: clamp(4px, 1.2vh, 10px) auto 0;
+  pointer-events: none;
+}
+
+.little-prince__art {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: clamp(72px, 8vw, 100px);
+  filter: drop-shadow(0 10px 12px rgba(110, 74, 78, 0.12));
+}
+
+.little-prince__art--prince {
+  height: clamp(86px, 10vw, 118px);
+  transform: rotate(-2.5deg);
+}
+
+.little-prince__art--rose {
+  transform: rotate(1.5deg) translateY(2px);
+}
+
+.little-prince__art--fox {
+  transform: rotate(-1.5deg);
 }
 
 /* ---------- 背景音乐 ---------- */

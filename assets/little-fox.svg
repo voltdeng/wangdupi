@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 150" role="img" aria-label="坐着的小狐狸">
+  <g stroke="#6a4aad" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M42 34 l2.6 5.8 5.8 2.6 -5.8 2.6 -2.6 5.8 -2.6 -5.8 -5.8 -2.6 5.8 -2.6z" fill="#e9b45f" stroke="none"/>
+    <circle cx="153" cy="27" r="2" fill="#b99be8" stroke="none"/>
+    <circle cx="165" cy="52" r="1.5" fill="#e7a685" stroke="none"/>
+
+    <path d="M124 128 C151 135 174 114 168 88 C164 69 144 68 138 84 C151 83 156 95 146 105 C138 114 124 115 114 111 Z" fill="#e7a685"/>
+    <path d="M164 80 C162 75 157 73 152 75 C154 79 156 82 158 84 C160 83 162 81 164 80 Z" fill="#fff3e8" stroke-width="2.4"/>
+
+    <path d="M74 136 C68 118 74 98 91 89 C111 80 130 94 131 113 C132 126 123 138 108 141 C94 143 82 142 74 136 Z" fill="#e7a685"/>
+    <path d="M82 125 C81 109 90 99 101 100 C113 102 120 114 117 126 C111 136 90 137 82 125 Z" fill="#fff3e8" stroke-width="2.6"/>
+    <ellipse cx="86" cy="138" rx="13" ry="7" fill="#fff3e8" stroke-width="2.6"/>
+    <ellipse cx="108" cy="139" rx="13" ry="7" fill="#fff3e8" stroke-width="2.6"/>
+
+    <path d="M76 72 L68 42 L91 57 Z" fill="#e7a685"/>
+    <path d="M103 58 L125 40 L119 72 Z" fill="#e7a685"/>
+    <path d="M78 66 L73 51 L86 58 Z" fill="#f8d8c8" stroke="none"/>
+    <path d="M108 60 L120 49 L116 66 Z" fill="#f8d8c8" stroke="none"/>
+
+    <path d="M73 84 C72 67 82 56 96 56 C111 56 122 69 121 85 C120 99 109 108 96 108 C83 108 73 99 73 84 Z" fill="#e7a685"/>
+    <ellipse cx="96" cy="92" rx="15" ry="10" fill="#fff3e8" stroke-width="2.4"/>
+    <path d="M87 85 Q90 82 93 85" fill="none" stroke-width="2.4"/>
+    <path d="M99 85 Q102 82 105 85" fill="none" stroke-width="2.4"/>
+    <path d="M96 88 L92 91 Q96 94 100 91 Z" fill="#4a3160" stroke="none"/>
+    <path d="M96 94 L96 97" fill="none" stroke-width="2"/>
+    <path d="M92 97 Q96 100 100 97" fill="none" stroke-width="2"/>
+    <circle cx="82" cy="92" r="3.5" fill="#f4b6a4" stroke="none" opacity=".55"/>
+    <circle cx="110" cy="92" r="3.5" fill="#f4b6a4" stroke="none" opacity=".55"/>
+  </g>
+</svg>

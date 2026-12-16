@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 200" role="img" aria-label="小王子站在小小的星球上">
+  <g stroke="#6a4aad" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 29 l2.8 6.2 6.2 2.8 -6.2 2.8 -2.8 6.2 -2.8 -6.2 -6.2 -2.8 6.2 -2.8z" fill="#e9b45f" stroke="none"/>
+    <path d="M143 39 l2.2 5.2 5.2 2.2 -5.2 2.2 -2.2 5.2 -2.2 -5.2 -5.2 -2.2 5.2 -2.2z" fill="#b99be8" stroke="none"/>
+    <circle cx="136" cy="19" r="2" fill="#e7a685" stroke="none"/>
+    <circle cx="33" cy="69" r="1.6" fill="#b99be8" stroke="none"/>
+    <circle cx="148" cy="80" r="1.5" fill="#e7a685" stroke="none"/>
+
+    <ellipse cx="85" cy="162" rx="62" ry="26" fill="#f4d8c4"/>
+    <path d="M144 151 C154 157 156 167 148 174" fill="none" stroke-width="2" opacity=".5"/>
+    <ellipse cx="51" cy="164" rx="9" ry="4" fill="#ecd0ba" stroke-width="2"/>
+    <ellipse cx="118" cy="171" rx="6.5" ry="3" fill="#ecd0ba" stroke-width="2"/>
+
+    <path d="M76 117 C74 125 72 132 70 139 L80 141 C82 133 83 127 84 121 L88 121 C89 128 92 136 94 141 L104 139 C99 130 96 122 94 116 Z" fill="#7a5ad4"/>
+    <path d="M68 139 Q75 136 82 142 L80 148 Q72 151 66 146 Z" fill="#5d3f9e"/>
+    <path d="M94 141 Q101 136 107 140 L109 148 Q102 151 96 146 Z" fill="#5d3f9e"/>
+    <path d="M66 84 C74 79 96 79 104 84 L110 122 C94 130 76 130 60 122 Z" fill="#fff7ef"/>
+    <path d="M85 84 L85 125" fill="none" stroke-width="2" opacity=".4"/>
+    <circle cx="85" cy="102" r="2.1" fill="#e7a685" stroke="none"/>
+    <path d="M67 88 C56 96 52 107 56 116" fill="none"/>
+    <path d="M103 88 C114 96 118 106 114 115" fill="none"/>
+    <circle cx="56" cy="119" r="4.5" fill="#ffe8d4" stroke-width="2.5"/>
+    <circle cx="114" cy="118" r="4.5" fill="#ffe8d4" stroke-width="2.5"/>
+
+    <path d="M67 78 C74 84 96 84 103 78 L104 87 C96 94 74 94 66 87 Z" fill="#e7a685"/>
+    <path d="M67 82 C52 76 40 88 27 86 C34 95 53 98 68 91 Z" fill="#e7a685"/>
+    <path d="M65 89 C52 90 44 96 36 102 C48 103 59 99 68 93 Z" fill="#f1bea2"/>
+
+    <circle cx="85" cy="58" r="21" fill="#ffe8d4"/>
+    <path d="M64 60 C60 48 65 41 69 40 C66 30 75 25 80 32 C82 20 93 19 94 31 C103 26 111 36 105 44 C113 48 111 58 105 63 C99 52 92 48 85 48 C77 48 70 53 64 60 Z" fill="#efbf63"/>
+    <circle cx="78" cy="59" r="1.8" fill="#4a3160" stroke="none"/>
+    <circle cx="92" cy="59" r="1.8" fill="#4a3160" stroke="none"/>
+    <path d="M80 67 Q85 71 90 67" fill="none" stroke-width="2.2"/>
+    <circle cx="72" cy="65" r="3" fill="#f4b6a4" stroke="none" opacity=".6"/>
+    <circle cx="98" cy="65" r="3" fill="#f4b6a4" stroke="none" opacity=".6"/>
+  </g>
+</svg>
