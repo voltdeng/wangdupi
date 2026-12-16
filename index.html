@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f4ff">
+  <meta name="description" content="王肚皮，生日快乐！Happy Birthday!">
+  <meta name="robots" content="noindex, nofollow">
+  <title>王肚皮 · Happy Birthday</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="confetti" id="confetti" aria-hidden="true"></div>
+
+  <div class="balloons balloons--left" aria-hidden="true">
+    <svg viewBox="0 0 250 390" fill="none">
+      <defs>
+        <linearGradient id="lb-purple" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#d4c6ff"/>
+          <stop offset="1" stop-color="#7b5be8"/>
+        </linearGradient>
+        <linearGradient id="lb-blue" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#d9e8ff"/>
+          <stop offset="1" stop-color="#5f82f0"/>
+        </linearGradient>
+        <linearGradient id="lb-light" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#ffffff"/>
+          <stop offset="1" stop-color="#c2b3ff"/>
+        </linearGradient>
+      </defs>
+
+      <g class="balloon balloon--a">
+        <path d="M104 188 C 126 238 76 268 102 360" stroke="#b6a7e6" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M93 175 l11 14 11 -14 z" fill="#7b5be8"/>
+        <ellipse cx="104" cy="112" rx="56" ry="68" fill="url(#lb-purple)"/>
+        <ellipse cx="84" cy="86" rx="13" ry="22" transform="rotate(-28 84 86)" fill="#ffffff" fill-opacity=".25"/>
+      </g>
+
+      <g class="balloon balloon--b">
+        <path d="M188 144 C 170 200 212 250 184 330" stroke="#b6a7e6" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M177 132 l11 14 11 -14 z" fill="#5f82f0"/>
+        <ellipse cx="188" cy="77" rx="43" ry="53" fill="url(#lb-blue)"/>
+        <ellipse cx="174" cy="58" rx="10" ry="17" transform="rotate(-28 174 58)" fill="#ffffff" fill-opacity=".28"/>
+      </g>
+
+      <g class="balloon balloon--c">
+        <path d="M57 310 C 49 340 62 362 53 388" stroke="#b6a7e6" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M48 299 l9 12 9 -12 z" fill="#b9a8ff"/>
+        <ellipse cx="57" cy="259" rx="30" ry="37" fill="url(#lb-light)"/>
+        <ellipse cx="48" cy="246" rx="7" ry="13" transform="rotate(-28 48 246)" fill="#ffffff" fill-opacity=".5"/>
+      </g>
+    </svg>
+  </div>
+
+  <div class="balloons balloons--right" aria-hidden="true">
+    <svg viewBox="0 0 250 390" fill="none">
+      <defs>
+        <linearGradient id="rb-purple" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#c9b8ff"/>
+          <stop offset="1" stop-color="#6e51df"/>
+        </linearGradient>
+        <linearGradient id="rb-blue" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#d3e4ff"/>
+          <stop offset="1" stop-color="#5a7fee"/>
+        </linearGradient>
+      </defs>
+
+      <g class="balloon balloon--d">
+        <path d="M178 148 C 200 200 160 246 188 338" stroke="#b6a7e6" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M168 135 l10 14 10 -14 z" fill="#6e51df"/>
+        <ellipse cx="178" cy="80" rx="48" ry="58" fill="url(#rb-purple)"/>
+        <ellipse cx="160" cy="59" rx="11" ry="19" transform="rotate(-28 160 59)" fill="#ffffff" fill-opacity=".24"/>
+      </g>
+
+      <g class="balloon balloon--e">
+        <path d="M88 208 C 70 258 110 300 86 378" stroke="#b6a7e6" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M79 197 l9 12 9 -12 z" fill="#5a7fee"/>
+        <ellipse cx="88" cy="154" rx="34" ry="42" fill="url(#rb-blue)"/>
+        <ellipse cx="77" cy="140" rx="8" ry="14" transform="rotate(-28 77 140)" fill="#ffffff" fill-opacity=".28"/>
+      </g>
+    </svg>
+  </div>
+
+  <main class="page" id="main">
+    <section class="stage" aria-labelledby="birthday-title">
+      <p class="eyebrow">
+        <span aria-hidden="true">✦</span>
+        TODAY IS YOUR DAY
+        <span aria-hidden="true">✦</span>
+      </p>
+
+      <h1 class="title" id="birthday-title">
+        <span class="title__happy">Happy</span>
+        <span class="title__birthday">Birthday</span>
+      </h1>
+
+      <div class="name-row">
+        <span class="name-row__star" aria-hidden="true">✦</span>
+        <p class="name">王肚皮</p>
+        <span class="name-row__star" aria-hidden="true">✦</span>
+      </div>
+      <p class="pun">肚子的肚，肚皮的皮</p>
+      <p class="wish">生日快乐！愿你每天都被好心情包围。</p>
+
+      <div class="tracks" role="group" aria-label="生日歌曲">
+        <button
+          class="track"
+          type="button"
+          data-audio="audio-hb"
+          data-label="生日快乐歌（儿歌版）"
+          aria-label="播放 · 生日快乐歌（儿歌版）"
+        >
+          <span class="track__play" aria-hidden="true">
+            <svg class="icon-play" viewBox="0 0 24 24"><path d="M8.5 5.5v13l10-6.5z" fill="currentColor"/></svg>
+            <svg class="icon-pause" viewBox="0 0 24 24"><path d="M7 5h3.2v14H7zM13.8 5H17v14h-3.2z" fill="currentColor"/></svg>
+          </span>
+          <span class="track__body">
+            <span class="track__eyebrow">儿歌版</span>
+            <span class="track__title">生日快乐歌</span>
+            <span class="track__meta">Happy Birthday Song · CoComelon</span>
+          </span>
+          <span class="track__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="track__progress" aria-hidden="true"><i></i></span>
+        </button>
+
+        <button
+          class="track"
+          type="button"
+          data-audio="audio-cure"
+          data-label="The Cure（Lady Gaga）"
+          aria-label="播放 · The Cure（Lady Gaga）"
+        >
+          <span class="track__play" aria-hidden="true">
+            <svg class="icon-play" viewBox="0 0 24 24"><path d="M8.5 5.5v13l10-6.5z" fill="currentColor"/></svg>
+            <svg class="icon-pause" viewBox="0 0 24 24"><path d="M7 5h3.2v14H7zM13.8 5H17v14h-3.2z" fill="currentColor"/></svg>
+          </span>
+          <span class="track__body">
+            <span class="track__eyebrow">单曲</span>
+            <span class="track__title">The Cure</span>
+            <span class="track__meta">Lady Gaga</span>
+          </span>
+          <span class="track__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="track__progress" aria-hidden="true"><i></i></span>
+        </button>
+      </div>
+
+      <p class="hint">轻触卡片，为你放首歌 <span aria-hidden="true">♪</span></p>
+      <p class="message" id="audioMessage" role="status" aria-live="polite"></p>
+    </section>
+
+    <footer class="footer">Happy Birthday · 王肚皮</footer>
+  </main>
+
+  <audio
+    id="audio-hb"
+    preload="metadata"
+    src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/9e/98/e39e9883-427f-ddbe-875c-e9c60e5d3818/mzaf_16353553034041479558.plus.aac.p.m4a"
+  ></audio>
+  <audio
+    id="audio-cure"
+    preload="metadata"
+    src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/7c/56/9c7c5636-d019-74b5-56ba-84f40b01dfab/mzaf_11397362628090492062.plus.aac.p.m4a"
+  ></audio>
+
+  <script src="main.js"></script>
+</body>
+</html>
